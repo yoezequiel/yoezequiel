@@ -25,7 +25,7 @@ text { animation: fadeIn 1.2s ease-in-out forwards; }
 <tspan x="450" y="30">yoezequiel</tspan> -————————————————————————————————————————————-—-
 <tspan x="450" y="50" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan x="700" class="value">Omarchy 3.8.2, Linux</tspan>
 <tspan x="450" y="70" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan x="700" class="value" id="age_data">4 years, 3 months, 2 days</tspan>
-<tspan x="450" y="90" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan x="700" class="value">CROBF</tspan>
+<tspan x="450" y="90" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan x="700" class="value">yoezequiel.dev</tspan>
 <tspan x="450" y="110" class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan x="700" class="value">Fullstack develper</tspan>
 <tspan x="450" y="130" class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan x="700" class="value">vscode</tspan>
 <tspan x="450" y="150" class="cc">. </tspan>
